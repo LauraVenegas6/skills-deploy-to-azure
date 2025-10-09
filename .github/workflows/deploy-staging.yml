@@ -21,4 +21,4 @@ jobs:
           creds: ${{ secrets.AZURE_CREDENTIALS }}
 
       - name: Deploy to staging
-        run: az webapp up --name myapp-staging-LauraVenegas6 --location "eastus"
+        run: az webapp up --name webapp-staging-lauravenegas6-123 --location "eastus"
